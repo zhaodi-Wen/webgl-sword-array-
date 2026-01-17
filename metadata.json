@@ -1,0 +1,7 @@
+{
+  "name": "Spirit Sword Array",
+  "description": "Control a mystical array of flying swords using hand gestures. Recreates the Da Geng Sword Array effect.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
